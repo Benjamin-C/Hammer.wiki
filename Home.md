@@ -13,5 +13,3 @@ Version History
 
 * 1.1 - Fixed a bug where the surrounding blocks were not broken with the pickaxe that represented the hammer, leading to enchantments not being applied to any but the directly broken block.
 * 1.0 - Added hammers and excavators
-
-[[category: plugins]]
